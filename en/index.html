@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lizcano Gil · Author · Publisher</title>
+<meta name="description" content="Open-access books and essays by Luis Arturo Lizcano Gil, medical geneticist. Lizcano Gil, Autor · Editor imprint.">
+<link rel="alternate" hreflang="es" href="https://lizcanogil.com/">
+<link rel="alternate" hreflang="en" href="https://lizcanogil.com/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Serif&family=Source+Serif+4:opsz,wght@8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: casa editorial sobria; el sello presenta y cada obra conserva su identidad.
+   IDEA: el catálogo de una editorial independiente, dos obras sobre la mesa.
+   PICTURE: el sello arriba; dos tarjetas de obra, cada una con su propia tipografía y color.
+   COLOUR and TYPE: blanco cálido, tinta azul del logo; carmesí para el libro, bermellón para la serie. Cormorant (sello y libro), Instrument Serif (serie), Inter (texto).
+   LAYOUT: cabecera corta, catálogo en la primera pantalla, luego autor y contacto. */
+:root{--bg:#FAF9F6;--ink:#1B2A41;--mut:#5E5B54;--line:#DDD8CC;--card:#FFFFFF;--crim:#8C1F28;--verm:#C9381F;--cream:#F6F2E9}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+header .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:16px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:52px;height:52px}
+.brand b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;letter-spacing:.16em;line-height:1}
+.brand span{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);margin-top:5px}
+nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.lang{display:flex;gap:2px;margin-left:10px;padding-left:12px;border-left:1px solid var(--line);align-items:center}.lang a{font-size:13px;font-weight:600;letter-spacing:.08em;padding:8px 8px}.lang a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+nav a{font-size:14px;text-decoration:none;color:var(--mut);padding:12px 12px;border-radius:6px}
+nav a:hover{color:var(--ink);background:#EFECE5}
+.intro{padding:clamp(32px,5vw,56px) 0 clamp(24px,3vw,36px)}
+.intro h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(32px,4.6vw,50px);line-height:1.08;max-width:820px;text-wrap:balance}
+.intro p{margin-top:12px;color:var(--mut);font-size:17px;max-width:680px}
+.cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;padding-bottom:clamp(48px,6vw,80px)}
+.obra{border:1px solid var(--line);display:flex;flex-direction:column;padding:clamp(24px,3vw,36px);position:relative}
+.obra .k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.obra h2{margin-top:14px;line-height:1.08;text-wrap:balance}
+.obra .s{margin-top:12px;font-style:italic;color:var(--mut)}
+.obra .m{margin-top:16px;font-size:14px;color:var(--mut)}
+.obra .acc{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;font-size:14px;font-weight:600;text-decoration:none;padding:12px 20px;border:1px solid currentColor;border-radius:2px}
+.btn.f{color:#fff}
+.libro{background:var(--cream)}
+.libro .k{color:var(--crim)}
+.libro h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(32px,3.4vw,42px)}
+.libro h2 em{display:block;font-style:normal;color:var(--crim);font-weight:700}
+.libro .s{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px}
+.libro .btn.f{background:var(--ink);border-color:var(--ink)}.libro .btn{color:var(--ink)}
+.ensayo{background:#fff}
+.ensayo .k{color:var(--verm);display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.ensayo .no{font-family:"Instrument Serif",Georgia,serif;font-size:64px;line-height:.8;color:var(--verm);letter-spacing:0;font-weight:400;margin-top:18px}
+.ensayo h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(28px,2.9vw,36px);margin-top:12px}
+.ensayo .s{font-family:"Instrument Serif",Georgia,serif;font-size:19px}
+.ensayo .btn.f{background:#141414;border-color:#141414}.ensayo .btn{color:#141414}
+.libro .btn.f,.ensayo .btn.f{color:#fff}
+.pdf{margin:16px 0 0;font-size:14px;color:#555}.pdf a{color:#141414;font-weight:600;text-underline-offset:3px}.pdf a:hover{color:var(--verm)}
+.btn:hover{opacity:.85}.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--verm);outline-offset:2px}
+section.band{border-top:1px solid var(--line);padding:clamp(40px,5vw,64px) 0}
+.band h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:32px;margin-bottom:20px}
+.autor{display:grid;grid-template-columns:180px minmax(0,1fr);gap:32px;align-items:start}
+.autor img{width:180px;height:225px;object-fit:cover;border:1px solid var(--line);padding:5px;background:#fff}
+.autor p{font-family:"Source Serif 4",Georgia,serif;font-size:17px;max-width:680px}
+.autor .orcid{margin-top:12px;font-size:14px;color:var(--mut);font-family:Inter,system-ui,sans-serif}
+.contacto{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.contacto div{border:1px solid var(--line);background:#fff;padding:18px 20px;font-size:15px}
+.contacto span{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mut);font-size:13px;text-align:center}
+@media(max-width:600px){.lang{margin-left:0;padding-left:0;border-left:0}.autor{grid-template-columns:minmax(0,1fr)}.autor img{width:150px;height:188px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="/en/"><img src="/sello.png" alt="Lizcano Gil imprint seal"><div><b>LIZCANO GIL</b><span>Author · Publisher</span></div></a>
+<nav aria-label="Sections"><a href="#publicaciones">Publications</a><a href="#autor">Author</a><a href="#contacto">Contact</a><span class="lang"><a href="/" lang="es">ES</a><a href="/en/" lang="en" aria-current="page">EN</a></span></nav>
+</div></header>
+
+<main class="w">
+<div class="intro">
+<h1>Books and essays by Luis Arturo Lizcano Gil</h1>
+<p>Open-access publications on science, institutions, society and power, published by the Lizcano Gil imprint.</p>
+</div>
+
+<div class="cat" id="publicaciones">
+<article class="obra ensayo">
+<div class="k"><span>Essays on Science, Society and the Future</span></div>
+<div class="no">001</div>
+<h2>Can a World‑Class University Be Deliberately Built in a Single Generation?</h2>
+<p class="s">Singapore and scientific excellence as the outcome of institutional design</p>
+<p class="m">November 2026 · English and Spanish · DOI 10.5281/zenodo.24632573</p>
+<div class="acc"><a class="btn f" href="/ensayos/001/en.html">Read the essay</a><a class="btn" href="/ensayos/001/" lang="es">Leer en español</a></div>
+<p class="pdf">Download PDF: <a href="https://zenodo.org/records/24632573/files/Essay%20001%20World%20Class%20University.pdf?download=1">English</a> · <a href="https://zenodo.org/records/24632573/files/Ensayo%20001%20Universidad%20de%20elite%20mundial.pdf?download=1" lang="es">español</a></p>
+</article>
+
+<article class="obra libro">
+<div class="k">Book · 2026 · In Spanish</div>
+<h2 lang="es">Gustavo Petro y la lógica <em>fascistizante</em></h2>
+<p class="s">Plebiscitary populism, Caesarism and autocratization in Colombia</p>
+<p class="m">202 pages · Available in Spanish only · Open digital edition (free PDF) and print edition · DOI 10.5281/zenodo.21896002</p>
+<div class="acc"><a class="btn f" href="/libros/petro/">View the book</a><a class="btn" href="/Gustavo_Petro_y_la_logica_fascistizante_Luis_Arturo_Lizcano_Gil.pdf">Download PDF</a></div>
+</article>
+</div>
+</main>
+
+<section class="band" id="autor"><div class="w">
+<h2>About the author</h2>
+<div class="autor">
+<img src="/autor.jpg" alt="Luis Arturo Lizcano Gil" width="180" height="225">
+<div>
+<p>Luis Arturo Lizcano Gil is a Colombian medical geneticist with 32 years of professional practice, a long dedication to neurogenetics and extensive experience as a postgraduate professor. He pioneered the FISH and PCR molecular techniques in Colombia and took part in the first births free of haemophilia A through preimplantation genetic diagnosis reported worldwide (1996). He has contributed to the development of public health policy and is one of the pioneers in the use and development of artificial intelligence applied to medicine in Colombia, a field in which he has worked since 2016.</p>
+<p class="orcid">ORCID: 0009-0004-9883-3007</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="contacto"><div class="w">
+<h2>Contact</h2>
+<div class="contacto">
+<div><span>General enquiries</span><a href="mailto:contacto@lizcanogil.com">contacto@lizcanogil.com</a></div>
+<div><span>Press</span><a href="mailto:prensa@lizcanogil.com">prensa@lizcanogil.com</a></div>
+<div><span>Corrections</span><a href="mailto:correcciones@lizcanogil.com">correcciones@lizcanogil.com</a></div>
+</div>
+</div></section>
+
+<footer><div class="w">© 2026 Luis Arturo Lizcano Gil · Lizcano Gil, Autor · Editor · Bogotá, Colombia<br>Open digital editions are distributed under a Creative Commons BY-NC-ND 4.0 licence.</div></footer>
+</body>
+</html>
